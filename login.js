@@ -1,3 +1,17 @@
-// Student login feature will be added later.
+const studentCredentials = {
+    username: "student1",
+    password: "12345"
+};
 
-module.exports = {};
+function loginStudent(username, password) {
+    if (
+        username === studentCredentials.username &&
+        password === studentCredentials.password
+    ) {
+        return "Login successful. Welcome student!";
+    } else {
+        return "Invalid username or password.";
+    }
+}
+
+module.exports = { loginStudent };
