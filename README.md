@@ -2,8 +2,7 @@
 
 ## About the Project
 
-This is a simple Student Management System
-built with JavaScript.
+This is a Student Management System for managing student records.
 
 ## Features
 
