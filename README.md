@@ -1,8 +1,9 @@
 # Student Management System
 
-## About the Project
+## About the project
 
-This is a Student Management System for managing examination results.
+This is a Student Management System
+for managing student records and examination results.
 
 ## Features
 
